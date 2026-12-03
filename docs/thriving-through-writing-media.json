@@ -1,0 +1,20 @@
+{
+  "observed_on": "2026-12-03",
+  "site_url": "https://thriving-writing-conference.dslomp.chatgpt.site/",
+  "site_version": 5,
+  "video_url": "https://thriving-writing-conference.dslomp.chatgpt.site/media/conference-r3/conference-introduction.mp4",
+  "video_size_bytes": 1845759,
+  "video_sha256": "68d47e226e9b1c8042518f541d998e854e7c5b08138cf26fc3ad48eecbbfd3a4",
+  "duration_seconds_observed_from_media_metadata": 60,
+  "caption_source_url": "https://thriving-writing-conference.dslomp.chatgpt.site/media/conference-r3/captions.vtt",
+  "caption_sha256": "fd5b3a93471e11d9f6ae3b1ea046a94ec87604bf7402aa13081a69a81ec58849",
+  "transcript_source_url": "https://thriving-writing-conference.dslomp.chatgpt.site/media/conference-r3/transcript.txt",
+  "transcript_local_provenance": "Original transcript file copied from conference-r3 source, including narration disclosure and visual description.",
+  "captions_status": "Original source VTT copied; 19 cues. SHA-256 matches the approved v5 inventory.",
+  "poster_status": "Exact frame at 0.5 seconds extracted from the original approved 60-second video.",
+  "screenshot_notes": {
+    "ttw-inbox.jpg": "Actual fictional NextPot inbox and empty reply composer, prior to test submission.",
+    "ttw-learning-plan.jpg": "Prepared fictional example plan; Example label retained.",
+    "ttw-comparative-report.jpg": "Prepared fictional comparison report. Invented-data disclosure and descriptive-gain qualification retained; image shows first two domain rows, not all seven."
+  }
+}

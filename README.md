@@ -6,6 +6,7 @@ Source for [davidslomp.ca](https://davidslomp.ca/), a static HTML/CSS/JavaScript
 - `index.html` — home
 - `about.html`
 - `research.html`
+- `thriving-through-writing.html` — project overview, video and public demonstration
 - `publications.html`
 - `engagement.html`
 - `mentoring.html`
@@ -14,6 +15,7 @@ Source for [davidslomp.ca](https://davidslomp.ca/), a static HTML/CSS/JavaScript
 - `css/styles.css`
 - `js/site.js`
 - `assets/images/` — web-ready photographs and retained source assets
+- `assets/media/thriving-through-writing/` — original overview video, captions and transcript
 
 ## Site purpose
 - Presents a coherent public-facing research profile instead of a CV-only presence.
@@ -44,6 +46,14 @@ David confirmed that he stepped down as Associate Dean at the end of August 2026
 
 ## Deployment
 GitHub Pages publishes the site from the `main` branch. Develop changes on a branch, validate them, and merge through a pull request.
+
+## Thriving Through Writing feature
+
+The homepage introduces the project after Current direction. Research links to the permanent project page; Engagement offers a separate invitation to the public conference demonstration. The demonstration and three sample lessons are open without an account; the wider 70-lesson collection requires access to the full system.
+
+The 60-second overview and its 19-cue English caption track are unmodified copies of the conference-r3 media. They are served from the same origin as the website so caption playback does not depend on cross-origin permissions. The transcript and visual description are also available in the page. The poster is an exact frame from the video, and the three demonstration images are crops of the actual fictional interface. Media provenance is recorded in `docs/thriving-through-writing-media.json`.
+
+Before publication, check the homepage and project page at desktop and phone widths, native video playback and captions, the transcript disclosure, internal page links and the three public lesson destinations. Treat illustrated profiles as fictional examples and the project as ongoing research and development.
 
 ## Notes
 - The site intentionally avoids copying external images or university branding assets.
