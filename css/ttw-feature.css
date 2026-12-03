@@ -1,0 +1,61 @@
+/* Thriving Through Writing homepage feature; shared site styles remain intact. */
+.ttw-home-feature {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 1.7rem 2.25rem;
+  align-items: center;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  scroll-margin-top: 7rem;
+}
+.ttw-home-copy { min-width: 0; }
+.ttw-home-copy .kicker { margin-bottom: .85rem; }
+.ttw-home-copy h2 { max-width: 15ch; margin-bottom: .8rem; }
+.ttw-home-copy p { color: var(--muted); margin: .8rem 0 0; }
+.ttw-home-copy .ttw-home-descriptor {
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1.4;
+  font-weight: 650;
+  margin-bottom: 1rem;
+}
+.ttw-home-video { margin: 0; min-width: 0; }
+.ttw-home-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #102539;
+}
+.ttw-home-video figcaption {
+  display: grid;
+  gap: .25rem;
+  margin-top: .85rem;
+  font-size: .9375rem;
+  color: var(--muted);
+}
+.ttw-home-video figcaption strong { color: var(--text); }
+.ttw-home-video figcaption a { text-decoration: underline; text-underline-offset: .15em; }
+.ttw-home-actions { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.ttw-home-actions .cta-row { margin-top: 0; }
+.ttw-home-actions .cta-row .btn,
+#thriving-through-writing .cta-row .btn { white-space: normal; text-align: center; max-width: 100%; }
+.ttw-home-access { color: var(--muted); font-size: .9375rem; max-width: 83ch; margin: .85rem 0 0; }
+.ttw-home-feature :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+#thriving-through-writing { scroll-margin-top: 7rem; }
+@media (max-width: 800px) {
+  .ttw-home-feature { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ttw-home-copy h2 { max-width: none; }
+  .ttw-home-actions { grid-column: auto; }
+}
+@media (max-width: 480px) {
+  .ttw-home-actions .cta-row { flex-direction: column; align-items: stretch; }
+  .ttw-home-actions .btn { text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
